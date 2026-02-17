@@ -1,0 +1,19 @@
+[lint]
+ignore = [
+    "E501",  # line too long
+    "W503",  # line break before binary operator
+]
+
+[lint.per-file-ignores]
+"*.py" = [
+    "E402",  # module level import not at top of file
+]
+
+[lint.ruff]
+exclude = [".venv", "build", "dist"]
+
+[lint.pyright]
+# Disable strict Pyright checking for PySide6
+reportUnknownMemberType = false
+reportUnknownVariableType = false
+reportMissingTypeStubs = false

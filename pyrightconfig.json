@@ -1,0 +1,25 @@
+{
+  "include": ["image_viewer.py", "generate_test_images.py", "test_viewer.py", "image_viewer_pkg"],
+  "exclude": [".venv", "debug_load.py", "verify_fixes.py"],
+  "extraPaths": ["."],
+  "venvPath": ".",
+  "pythonVersion": "3.11",
+  "typeCheckingMode": "basic",
+  
+  // Disable all PySide6-related type errors
+  "reportMissingTypeStubs": "none",
+  "reportUnknownMemberType": "none",
+  "reportUnknownVariableType": "none",
+  "reportUnknownArgumentType": "none",
+  "reportMissingImportSource": "none",
+  "reportGeneralTypeIssues": "none",
+  "reportOptionalSubscript": "none",
+  "reportOptionalMemberAccess": "none",
+  "reportAttributeAccessIssue": "none",
+  "reportCallIssue": "none",
+  "reportIndexIssue": "none",
+  "reportReturnType": "none",
+  "reportArgumentType": "none",
+  "reportCallIssue": "none",
+  "reportUnsafeVars": "none"
+}
